@@ -1,0 +1,7 @@
+playa;Donde las olas mueren y la arena quema;mar
+selva;El verde te abraza y los jaguares rugen;vegetacion
+montaña;Donde el viento silba en las alturas rocosas;altura
+pantano;Aguas estancadas donde el lodo te atrapa;barro
+cueva;Busca donde el sol no llega y la oscuridad es total;oscuridad
+cascada;El agua cae con fuerza eterna desde el rio;corriente
+tesoro;El cofre de oro yace bajo el signo de la cruz;oro

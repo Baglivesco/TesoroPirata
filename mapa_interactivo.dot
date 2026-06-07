@@ -1,0 +1,13 @@
+digraph MapaIsla {
+    node [shape=circle, style=filled, fillcolor=lightblue, fontname="Arial", fontcolor=black, penwidth=2];
+    edge [fontname="Arial", fontsize=10, color=gray50, penwidth=1.5];
+    "cascada" -> "tesoro" [label="6"];
+    "pantano" -> "tesoro" [label="15"];
+    "cueva" -> "tesoro" [label="2"];
+    "montaña" -> "cascada" [label="7"];
+    "montaña" -> "cueva" [label="3"];
+    "selva" -> "pantano" [label="8"];
+    "selva" -> "cueva" [label="4"];
+    "playa" -> "montaña" [label="12"];
+    "playa" -> "selva" [label="5"];
+}

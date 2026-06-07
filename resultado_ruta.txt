@@ -1,0 +1,8 @@
+--- SECUENCIA CORRECTA DE EXPLORACION ENCONTRADA ---
+-> playa
+-> montaña
+-> selva
+-> cascada
+-> cueva
+-> pantano
+-> tesoro

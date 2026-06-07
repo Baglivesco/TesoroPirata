@@ -1,0 +1,9 @@
+playa;selva;5
+playa;montaña;12
+selva;cueva;4
+selva;pantano;8
+montaña;cueva;3
+montaña;cascada;7
+pantano;tesoro;15
+cueva;tesoro;2
+cascada;tesoro;6
